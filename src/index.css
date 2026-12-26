@@ -1,0 +1,86 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  font-family: var(--font-sans);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Custom subtle scrollbars for side panels */
+.panel-scroll::-webkit-scrollbar {
+  width: 6px;
+}
+
+.panel-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.panel-scroll::-webkit-scrollbar-thumb {
+  background-color: rgba(148, 163, 184, 0.35);
+  border-radius: 9999px;
+}
+
+.panel-scroll::-webkit-scrollbar-thumb:hover {
+  background-color: rgba(100, 116, 139, 0.55);
+}
+
+/* Clean markdown styling inside Maps Grounding answers */
+.grounding-prose p {
+  margin-bottom: 0.65rem;
+  line-height: 1.6;
+}
+
+.grounding-prose p:last-child {
+  margin-bottom: 0;
+}
+
+.grounding-prose ul,
+.grounding-prose ol {
+  margin: 0.5rem 0 0.75rem 1.2rem;
+  line-height: 1.55;
+}
+
+.grounding-prose ul {
+  list-style-type: disc;
+}
+
+.grounding-prose ol {
+  list-style-type: decimal;
+}
+
+.grounding-prose li {
+  margin-bottom: 0.35rem;
+}
+
+.grounding-prose strong {
+  font-weight: 600;
+  color: #0f172a;
+}
+
+.grounding-prose a {
+  color: #1d4ed8;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Jelajah Peta",
+  "description": "Demo interaktif Google Maps Platform untuk pencarian tempat, rute perjalanan, dan eksplorasi lokasi berbasis data Google Maps terkini.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
